@@ -1,6 +1,6 @@
 # aws-rds-oracle-mysql-ee-5.7-cis-baseline
 
-InSpec Profile to validate the secure configuration of aws-rds-infrastructure-cis-baseline, against [CIS'](https://www.cisecurity.org/cis-benchmarks/) AWS RDS MYSQL Server Enterprise version 5.7
+InSpec profile with tests mapped to the [CIS Oracle MySQL Enterprise Edition 5.7 Benchmark](https://www.cisecurity.org/cis-benchmarks/). Note that the execution of this profile does not constitute a formal validation of any software system against any CIS Benchmark; for full validation, use [CIS SecureSuite](https://www.cisecurity.org/cis-securesuite).
 
 ## Getting Started  
 It is intended and recommended that InSpec run this profile from a __"runner"__ host (such as a DevOps orchestration server, an administrative management system, or a developer's workstation/laptop) against the target remotely.

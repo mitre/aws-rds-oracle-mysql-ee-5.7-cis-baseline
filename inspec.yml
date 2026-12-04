@@ -3,7 +3,7 @@ title: aws-rds-oracle-mysql-ee-5.7-cis-baseline
 maintainer: MITRE InSpec Team
 copyright: The MITRE Corporation, 2018
 copyright_email: .
-summary: 'InSpec Validation Profile for AWS RDS Mysql server enterprise edition 5.7 CIS'
+summary: "InSpec profile with tests mapped to the CIS Oracle MySQL Enterprise Edition 5.7 Benchmark"
 license: Apache-2.0
 version: 1.0.10
 inspec_version: ">= 4.0"
